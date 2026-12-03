@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/WORKFLOW.md
+!/templates/
+/templates/*
+!/templates/报销核对.md
+!/templates/出行发票/
+/templates/出行发票/*
+!/templates/出行发票/.gitkeep
+!/templates/住宿发票/
+/templates/住宿发票/*
+!/templates/住宿发票/.gitkeep
+!/templates/付款记录/
+/templates/付款记录/*
+!/templates/付款记录/计算.xlsx
