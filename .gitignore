@@ -2,6 +2,7 @@
 !/.gitignore
 !/LICENSE
 !/README.md
+!/USAGE.md
 !/WORKFLOW.md
 !/templates/
 /templates/*
